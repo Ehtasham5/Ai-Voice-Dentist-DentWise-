@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 function Footer() {
   return (
@@ -6,7 +7,7 @@ function Footer() {
       <div className="max-w-6xl mx-auto">
         <div className="grid md:grid-cols-4 gap-8">
           <div className="space-y-4">
-            <div className="flex items-center gap-2">
+            <Link href="/" className="flex items-center gap-2">
               <Image
                 src="/logo.png"
                 alt="DentWise Logo"
@@ -15,7 +16,7 @@ function Footer() {
                 className="w-8 h-8"
               />
               <span className="font-semibold text-lg">DentWise</span>
-            </div>
+            </Link>
             <p className="text-sm text-muted-foreground">
               AI-powered dental assistance that actually helps.
             </p>
@@ -25,68 +26,71 @@ function Footer() {
             <h4 className="font-medium mb-3">Product</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li>
-                <a href="#" className="hover:text-foreground">
+                <Link href="/how-it-works" className="hover:text-foreground">
                   How it works
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-foreground">
+                <Link href="/pricing" className="hover:text-foreground">
                   Pricing
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-foreground">
-                  FAQ
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="font-medium mb-3">Support</h4>
-            <ul className="space-y-2 text-sm text-muted-foreground">
-              <li>
-                <a href="#" className="hover:text-foreground">
-                  Help center
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-foreground">
-                  Contact us
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-foreground">
-                  Status
-                </a>
+                <Link href="/about" className="hover:text-foreground">
+                  About
+                </Link>
               </li>
             </ul>
           </div>
 
           <div>
-            <h4 className="font-medium mb-3">Legal</h4>
+            <h4 className="font-medium mb-3">Platform</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li>
-                <a href="#" className="hover:text-foreground">
-                  Privacy
-                </a>
+                <Link href="/appointments" className="hover:text-foreground">
+                  Book appointment
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-foreground">
-                  Terms
-                </a>
+                <Link href="/voice" className="hover:text-foreground">
+                  Voice assistant
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-foreground">
-                  Security
-                </a>
+                <Link href="/pro" className="hover:text-foreground">
+                  Plans &amp; Pro
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-medium mb-3">Trust</h4>
+            <ul className="space-y-2 text-sm text-muted-foreground">
+              <li>
+                <Link href="/about#privacy" className="hover:text-foreground">
+                  Privacy &amp; AI safety
+                </Link>
+              </li>
+              <li>
+                <Link href="/about#care" className="hover:text-foreground">
+                  Verified specialists
+                </Link>
+              </li>
+              <li>
+                <Link href="/how-it-works" className="hover:text-foreground">
+                  Consultation flow
+                </Link>
               </li>
             </ul>
           </div>
         </div>
 
         <div className="border-t mt-8 pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; 2026 DentWise. Built for real people with real dental questions.</p>
+          <p>
+            &copy; 2026 DentWise. Built for real people with real dental
+            questions.
+          </p>
         </div>
       </div>
     </footer>
